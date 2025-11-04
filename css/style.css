@@ -1,0 +1,44 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+main {
+    width: 800px;
+    margin: o auto;
+    background: fuchsia;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    position: relative;
+}
+
+
+nav {
+    height: 50px;
+    background: rgb(181, 113, 113);
+}
+section {
+    height: 150px;
+    background: #8b1111;
+    margin-left: 150px;
+}
+aside {
+    height: 100%;
+    background: yellow;
+    position: calc(100%-230px);
+    left: 0;
+    top: 50px;
+    width: 150px;
+}
+footer {
+
+background: linear-gradient(270deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.6) 39.51%, rgba(0, 0, 0, 0) 60.42%, rgba(0, 0, 0, 0) 100%);
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+}
+
+
+
